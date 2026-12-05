@@ -1,1 +1,1 @@
-# autoforge-real
+# instale configure e execute todas as  ferramentas necessárias para criar um sistema particular que com minha permissao ele possa publicar 3 infoprodutos por dia em marketplaces ,(infoprodutos de autofaturamento criados por ele) tudo para operação no celular com menu de configurações layout dinâmico 
